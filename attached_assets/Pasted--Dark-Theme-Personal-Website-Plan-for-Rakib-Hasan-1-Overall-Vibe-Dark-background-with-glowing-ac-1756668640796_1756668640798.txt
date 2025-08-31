@@ -1,0 +1,136 @@
+🌑 Dark Theme Personal Website Plan for Rakib Hasan
+1. Overall Vibe
+
+Dark background with glowing accents (neon blue, green, or gradient purple-pink).
+
+Subtle animated particles or flowing wave lines in the background.
+
+Smooth page transitions (Framer Motion).
+
+Bengali + English bilingual toggle (since many students in Bangladesh use both).
+
+2. Sections
+🏠 Hero Section
+
+Big intro:
+“Hi, I’m Rakib Hasan — a curious mind, a brilliant student, and a future innovator from Bangladesh.”
+
+Animated neon text effect for his name.
+
+Floating profile photo inside a glowing circular frame.
+
+Quick badges: Scholar, Debater, Tech Enthusiast, Dreamer.
+
+Background: moving aurora effect (like northern lights but dark-themed).
+
+👨‍🎓 About Rakib
+
+Short story: his journey as a Bangladeshi student.
+
+A timeline animation (school → college → university).
+
+Include local flavor: photo with friends at campus, debating competitions, science fairs.
+
+Card style bio: “Born in Dhaka, learning everywhere.”
+
+📚 Academics
+
+Animated GPA/Result chart (line graph glowing on hover).
+
+List of scholarships, achievements in Bangladesh education system.
+
+Example: “SSC (Science) — Golden GPA 5.00 (2019), HSC — Golden GPA 5.00 (2021).”
+
+💡 Skills & Interests
+
+Tab view with categories:
+
+Academic Strengths (Math, Science, ICT).
+
+Tech Skills (Web Dev basics, Python, etc).
+
+Soft Skills (Debating, Leadership, Writing).
+
+Animated skill bars glowing when hovered.
+
+🛠 Projects
+
+Each project as a card with neon border.
+
+Examples for mock data:
+
+“Student Result Management System (Python)”
+
+“Campus Event Website (React + Firebase)”
+
+“Science Olympiad Quiz App (JS)”
+
+Hover animation: card flips to show description + tools.
+
+🏆 Achievements
+
+Horizontal scrolling marquee with medals, certificates, trophies.
+
+Local touches: mention “Bangladesh Physics Olympiad”, “Inter College Debate Champion”, etc.
+
+Animated confetti effect on hover.
+
+🌍 Inspiration / Bangladesh Touch
+
+A section with a beautiful animated map of Bangladesh, highlighting Dhaka.
+
+Quote overlay: “From Bangladesh to the world, dreams have no borders.”
+
+🗣 Testimonials
+
+Friends, teachers giving short quotes.
+
+Example:
+
+“Rakib is not just brilliant in studies, but also inspiring to his peers.” — Sir Rahman, Teacher.
+
+✍️ Blog
+
+Dark glassmorphic cards with glowing borders.
+
+Mock titles:
+
+“How I prepared for HSC exams in Bangladesh”
+
+“My journey in Bangladesh Science Olympiad”
+
+“Why debating shaped my confidence”
+
+📩 Contact
+
+A clean glowing contact form.
+
+Social links (Facebook, LinkedIn, GitHub).
+
+Download Resume button (glowing border, bounce animation).
+
+3. Creative Features
+
+Dark theme neon mode toggle (blue, green, pink themes).
+
+Particles.js background with animated stars (Bangladesh night sky vibe).
+
+Typing effect for tagline in hero.
+
+Floating shapes (mathematical symbols, atoms, books).
+
+Achievement fireworks animation (trigger when clicking on trophies).
+
+Scroll-triggered animations (sections appear as if glowing from darkness).
+
+4. Bangladesh Perspective Extras
+
+Fonts: Use clean English font + Bangla font option (like SolaimanLipi).
+
+Add a section for cultural activities — debate, recitation, campus life.
+
+Optional “Dream Bangladesh 2041” section: Rakib’s vision of contributing to the country.
+
+Footer: A small line in Bangla — “শেখা বন্ধ করো না, স্বপ্ন দেখা বন্ধ করো না।”
+
+👉 So this plan makes the website not just a portfolio, but an experience — dark, glowing, alive with motion, and rooted in Rakib’s Bangladeshi student life.

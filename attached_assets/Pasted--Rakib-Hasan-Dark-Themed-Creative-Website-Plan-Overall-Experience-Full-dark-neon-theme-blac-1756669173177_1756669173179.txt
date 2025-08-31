@@ -1,0 +1,175 @@
+🌌 Rakib Hasan — Dark Themed Creative Website Plan
+🎨 Overall Experience
+
+Full dark neon theme (black base with gradients: purple → teal → pink).
+
+3D parallax scrolling — background shifts with mouse movement.
+
+Music mode toggle — light ambient instrumental plays when user clicks (muted by default).
+
+Cursor effects — glowing comet trail following cursor.
+
+Interactive Bangladeshi skyline silhouette at the footer (Dhaka skyline glowing at night).
+
+🚀 Sections with Creative Content
+1. 🏠 Hero Section (Rakib’s World)
+
+Huge glowing text:
+“Rakib Hasan — Student • Dreamer • Innovator”
+
+Animated typing effect tagline:
+“From Dhaka, building my future one step at a time.”
+
+3D floating hologram–style avatar of Rakib.
+
+Interactive buttons (glow + ripple):
+
+📄 Resume
+
+📷 Gallery
+
+🎥 Intro Video
+
+2. 👨‍🎓 About Rakib
+
+Split view: one side — glowing portrait, other side — animated text box.
+
+Story told with scroll-triggered timeline animation.
+
+Subsections:
+
+Childhood in Bangladesh (fun pics, school competitions).
+
+College journey (Olympiads, debate stages).
+
+Current dreams (AI, web dev, future Bangladesh).
+
+3. 📚 Academics Universe
+
+Animated constellation map where each star = subject.
+
+Clicking a star expands:
+
+Grades
+
+Certificates
+
+Notes (downloadable PDFs).
+
+Timeline of SSC → HSC → University → Future plans (glowing road).
+
+4. 💡 Skills & Superpowers
+
+Neon radial chart showing skill levels.
+
+Toggle view: Academic skills, Tech skills, Soft skills.
+
+On hover: skill icons animate (e.g., math = π glowing, programming = code brackets glowing).
+
+5. 🛠 Projects Lab
+
+Styled like a cyberpunk lab gallery.
+
+Project cards as holographic cubes — rotate on hover to show details.
+
+Example projects:
+
+Quiz App (Bangladesh Olympiad).
+
+Campus Event Website.
+
+Debate Management System.
+
+Each project has:
+
+Demo button (glows, opens in new tab).
+
+GitHub button (animated code icon).
+
+6. 🏆 Achievements Arcade
+
+Gamified achievements:
+
+Medals, trophies, certificates as glowing badges.
+
+On hover → card flips, shows year & story.
+
+“Level-up” animation when scrolling through milestones.
+
+Featured: Olympiads, Debate championships, SSC/HSC GPA 5.00, Scholarships.
+
+7. 🌍 Bangladesh Showcase
+
+Interactive glowing map of Bangladesh.
+
+Click a division → shows Rakib’s travels, competitions, events.
+
+Animated village-to-city journey (inspired by many Bangladeshi student stories).
+
+Quote overlay:
+“From the classrooms of Bangladesh to the world stage.”
+
+8. 🗣 Testimonials Wall
+
+Floating glowing speech bubbles with quotes.
+
+Teacher cards: “Rakib’s passion inspires others.”
+
+Friend cards: “The go-to guy for ideas and support.”
+
+9. ✍️ Blog & Thoughts
+
+Glassy neon cards for each post.
+
+Example topics:
+
+“How I prepared for SSC & HSC exams”
+
+“Bangladesh Science Olympiad — my journey”
+
+“Why debating changed my life”
+
+Each card glows brighter on hover + floating read button.
+
+10. 🎥 Gallery & Media
+
+Grid of photos + videos (debate competitions, science fairs, cultural events).
+
+Hover → Polaroid effect (like glowing film strips).
+
+Background music toggle (Bangladeshi instrumental).
+
+11. 🎮 Fun Zone
+
+Small interactive mini-game:
+
+Quiz about Rakib (questions pop up, glowing answers).
+
+Reward animation when correct.
+
+Puzzle: Drag & drop his achievements into correct year order.
+
+12. 📩 Contact Rakib
+
+Futuristic neon form: Name, Email, Message.
+
+Animated icons for Facebook, LinkedIn, GitHub.
+
+Footer: glowing skyline of Dhaka + motivational Bangla quote:
+“শেখা বন্ধ করো না, স্বপ্ন দেখা বন্ধ করো না।”
+
+🔥 Extra Unique Features
+
+Day/Night switch → site turns from neon dark to glowing dawn mode.
+
+Live achievements counter — updates dynamically (e.g., “10 projects completed, 5 debates won”).
+
+Memory lane slider — drag through Rakib’s childhood → today.
+
+AI Assistant popup — styled chatbot where Rakib “answers” FAQs about himself.
+
+Certificate Scanner — click an icon to reveal scanned certificates in gallery mode.
+
+Interactive resume — glowing timeline with download option.
+
+👉 Basically, this site will feel like Rakib’s digital universe — full of life, glowing neon, with every scroll revealing new surprises.
