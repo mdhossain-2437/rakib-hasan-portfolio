@@ -11,16 +11,14 @@
     }
   ],
   "routes": [
-    {
-      "src": "/api/(.*)",
-      "dest": "/dist/api/index.js"
-    },
-    {
-      "handle": "filesystem"
-    },
-    {
-      "src": "/(.*)",
-      "dest": "/dist/public/index.html"
-    }
+    { "src": "/api/(.*)", "dest": "/dist/api/index.js" },
+
+    { "src": "/assets/(.*)", "dest": "/dist/public/assets/$1" },
+    { "src": "/robots.txt", "dest": "/dist/public/robots.txt" },
+    { "src": "/sitemap.xml", "dest": "/dist/public/sitemap.xml" },
+    { "src": "/manifest.json", "dest": "/dist/public/manifest.json" },
+    { "src": "/favicon.ico", "dest": "/dist/public/favicon.ico" },
+
+    { "src": "/(.*)", "dest": "/dist/public/index.html" }
   ]
 }
